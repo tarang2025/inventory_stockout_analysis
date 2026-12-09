@@ -1,0 +1,14 @@
+{
+  "total_inventory_value": 427845.8,
+  "total_products": 60,
+  "out_of_stock_products": 10,
+  "low_stock_products": 17,
+  "healthy_stock_products": 33,
+  "at_risk_products": 27,
+  "avg_stock_cover_days": 15.85,
+  "inventory_turnover_ratio": 20.11,
+  "fast_moving_count": 17,
+  "slow_moving_count": 17,
+  "zero_demand_count": 5,
+  "total_recommended_replenishment_cost": 871073.5
+}
